@@ -1,0 +1,10 @@
+﻿@is_primary=true
+@days_window=10
+
+### number of reviews
+// @no-log
+GET http://localhost:5555/reviewers-history/count?isPrimary={{is_primary}}&daysWindow={{days_window}}
+
+### review history
+// @no-log
+GET http://localhost:5555/reviewers-history?pageIndex=0&pageSize=10

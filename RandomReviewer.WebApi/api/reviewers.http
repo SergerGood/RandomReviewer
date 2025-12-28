@@ -1,0 +1,22 @@
+﻿@absent_reviewer_id=1
+@is_absent=false
+
+### update reviewer absent
+// @no-log
+PUT http://localhost:5555/reviewers/{{absent_reviewer_id}}?isAbsent={{is_absent}}
+
+### list of all reviewers
+// @no-log
+GET http://localhost:5555/reviewers
+
+### absent reviewers
+// @no-log
+GET http://localhost:5555/reviewers/absent
+
+### available primary reviewers
+// @no-log
+GET http://localhost:5555/reviewers/active-primary
+
+### available secondary reviewers
+// @no-log
+GET http://localhost:5555/reviewers/active-secondary

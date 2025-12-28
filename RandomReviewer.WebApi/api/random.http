@@ -1,0 +1,6 @@
+﻿@skip_reviewer_id=0
+@days_window=10
+
+### get random reviewers
+// @no-log
+GET http://localhost:5555/random/next?skipReviewerId={{skip_reviewer_id}}&daysWindow={{days_window}}
